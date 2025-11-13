@@ -1,0 +1,12 @@
+D:\Task\Final-Task-EPAM\CoreLayer\bin\Debug\net9.0\CoreLayer.deps.json
+D:\Task\Final-Task-EPAM\CoreLayer\bin\Debug\net9.0\CoreLayer.dll
+D:\Task\Final-Task-EPAM\CoreLayer\bin\Debug\net9.0\CoreLayer.pdb
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.csproj.AssemblyReference.cache
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.AssemblyInfoInputs.cache
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.AssemblyInfo.cs
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.csproj.CoreCompileInputs.cache
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.dll
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\refint\CoreLayer.dll
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\CoreLayer.pdb
+D:\Task\Final-Task-EPAM\CoreLayer\obj\Debug\net9.0\ref\CoreLayer.dll

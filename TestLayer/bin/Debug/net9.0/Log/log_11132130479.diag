@@ -1,0 +1,16 @@
+2025-11-13T21:23:30.4889768+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.3+c252b64ad913ea9411fc5d17bfd5580d2d061497
+2025-11-13T21:23:30.5081961+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2025-11-13T21:23:30.5104149+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2025-11-13T21:23:30.5104221+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 21:23:30.446
+2025-11-13T21:23:30.5138581+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 17084
+2025-11-13T21:23:30.5139235+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 9.0.9
+2025-11-13T21:23:30.5139458+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\9.0.9\System.Private.CoreLib.dll
+2025-11-13T21:23:30.5139756+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2025-11-13T21:23:30.5139834+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: D:\Task\Final-Task-EPAM\TestLayer\bin\Debug\net9.0\TestLayer.dll
+2025-11-13T21:23:30.5142038+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory D:\Task\Final-Task-EPAM\TestLayer\bin\Debug\net9.0\Log --results-directory D:\Task\Final-Task-EPAM\TestResults --client-port 4053'
+2025-11-13T21:23:30.5172084+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2025-11-13T21:23:30.5631894+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2025-11-13T21:23:30.5707437+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'D:\Task\Final-Task-EPAM\TestLayer\bin\Debug\net9.0\TestLayer.testconfig.json' not found.
+2025-11-13T21:23:30.5730271+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2025-11-13T21:23:31.0442786+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.4' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2025-11-13T21:23:31.2883993+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter INFORMATION Включена параллелизация тестов для D:\Task\Final-Task-EPAM\TestLayer\bin\Debug\net9.0\TestLayer.dll (рабочие роли: 8, область: MethodLevel)

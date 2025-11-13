@@ -1,0 +1,15 @@
+D:\Task\Final-Task-EPAM\BuisinessLayer\bin\Debug\net9.0\BuisinessLayer.deps.json
+D:\Task\Final-Task-EPAM\BuisinessLayer\bin\Debug\net9.0\BuisinessLayer.dll
+D:\Task\Final-Task-EPAM\BuisinessLayer\bin\Debug\net9.0\BuisinessLayer.pdb
+D:\Task\Final-Task-EPAM\BuisinessLayer\bin\Debug\net9.0\CoreLayer.dll
+D:\Task\Final-Task-EPAM\BuisinessLayer\bin\Debug\net9.0\CoreLayer.pdb
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.csproj.AssemblyReference.cache
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.AssemblyInfoInputs.cache
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.AssemblyInfo.cs
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.csproj.CoreCompileInputs.cache
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\Buisines.3C5187A8.Up2Date
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.dll
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\refint\BuisinessLayer.dll
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\BuisinessLayer.pdb
+D:\Task\Final-Task-EPAM\BuisinessLayer\obj\Debug\net9.0\ref\BuisinessLayer.dll

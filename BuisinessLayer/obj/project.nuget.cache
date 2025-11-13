@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "O28y9ZuZatE=",
+  "success": true,
+  "projectFilePath": "D:\\Task\\Final-Task-EPAM\\BuisinessLayer\\BuisinessLayer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USeR\\.nuget\\packages\\selenium.webdriver\\4.38.0\\selenium.webdriver.4.38.0.nupkg.sha512"
+  ],
+  "logs": []
+}
